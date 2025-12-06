@@ -1,0 +1,103 @@
+#include<iostream>
+using namespace std;
+int main(){
+	int choice;
+	double price = 0.0;
+	string service;
+	
+	cout<<"======================================================================"<<endl;
+	cout<<"======================Little Ali Bites====================="<<endl;
+	cout<<"======================================================================"<<endl;
+	cout<<"=====================WELLCOME TO Little Ali Bites=========="<<endl;
+	cout<<"===================================================="<<endl;
+	cout<<"====================HAVE A GOOD DAY! WHAT WOULD YOU LIKE TO HAVE TODAY:================"<<endl;
+	
+	cout<<"====================MENU====================="<<endl;
+	cout<<"Press 1.For Zinger Burger........:"<<endl;
+		cout<<"Press 2.For fries ........:"<<endl;
+			cout<<"Press 3.For Chinese........"<<endl;
+				cout<<"Press 4.For Sandwhich........:"<<endl;
+					cout<<"Press 5.For chat........:"<<endl;
+						cout<<"Press 6.For Shawarma........:"<<endl;
+							cout<<"Press 7.For Chicken Handi........ :"<<endl;
+								cout<<"Press 8.For Fish........:"<<endl;
+									cout<<"Press 9.For Bariyani........:"<<endl;
+										cout<<"Press 10.For Chicken........:"<<endl;
+										cin>>choice;
+	
+	switch(choice){
+		case 1:
+			cout<<"Hello sir you selected Zinger burger:"<<endl;
+			price = 500;
+			break;
+		case 2:
+	      	cout<<"Hello sir you selected Fries:"<<endl;
+		     price = 200;
+	     	break;
+	    case 3:
+		    cout<<"Hello sir you selected Chinese:"<<endl;
+		 	price = 600;
+		 	break;
+		case 4:
+		 	cout<<"Hello sir you selected sandwhich:"<<endl;
+		 	price = 250;
+		 	break;
+	    case 5:
+			cout<<"Hello sir you selected chat:"<<endl;
+		 	price = 180;
+		 	break;
+	    case 6:
+	    	cout<<"Hello sir you selected shawarma :"<<endl;
+		 	price = 250;
+		 	break;
+		case 7:
+		    cout<<"Hello sir you selected Chicken Handii :"<<endl;
+		 	price = 1800;
+		 	break;
+		case 8:
+		    cout<<"Hello sir you selected Fish :"<<endl;
+		 	price = 2500;
+		 	break;	
+		case 9:
+		     cout<<"Hello sir you selected Bariyani :"<<endl;
+		 	price = 300;
+		 	break;	
+		case 10:
+		     cout<<"Hello sir you selected Chicken :"<<endl;
+		 	price = 900;
+		 	break;
+			return 0;
+			default:
+			cout<<" SORRY SIR INAVLID CHOICE: "<<endl;			  		
+	}	
+	cout<<"Would you like to DINE or TAKE AWAY ? (dine or take away):"<<endl;
+	cin>>service;
+	if(service=="DINE" || service=="dine"){
+		cout<<"Dine in service:"<<endl;
+		cout<<"A table Is prepared for you Guys on ground floor HALL NO 06:"<<endl;
+	}
+	    else if(service=="TAKE" || service=="take"){
+		cout<<"Take away in service:"<<endl;
+		cout<<"Your order will be  ready soon:"<<endl;
+	}
+	else{
+	 	cout<<"INVALID CHOICE:"<<endl;
+		 }
+
+		 
+		 
+		 
+		 cout<<"-------------------------------------"<<endl;
+		 cout<<"==============BILL_RACIEPIT=========="<<endl;
+		 cout<<"ITEM price in Rs."<<price<<endl;
+		 cout<<"Service: "<<service<<endl;
+		 cout<<"Total bill Rs:"<<price<<endl;
+		 cout<<"-------------------------------------"<<endl;
+		 
+		 return 0;
+		 
+		 
+	
+									
+										
+}
